@@ -6,9 +6,26 @@ Basically everything that the driver interacts with it mainly includes these thr
 2. Driver Electronics
 3. Rear-Vision
 
-## Telemetry
+# Telemetry
 
-Telemetry includes how we will get the data to the driver side and to the field team. Main sub systems are:
+Telemetry includes how we will get the data to the field team. Main sub systems are:
+
+* Position Velocity (GPS)
+* Position
+* Battery Percentage
+* Motor Inputs
+* Solar Output
+* Temperature of the Controllers
+* Accumulator Temperature
+
+# Driver Electronics
+
+* Speed Gauge
+* Net Charging
+* Indicator Electronics
+* Break Lights, Reverse Lights
+
+# Rear Vision
 
 
 
